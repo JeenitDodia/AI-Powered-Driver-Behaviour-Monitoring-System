@@ -1,0 +1,5 @@
+# Training-specific extra dependencies (installed on top of backend/requirements.txt)
+onnx>=1.16.0
+onnxslim>=0.1.32
+matplotlib>=3.9.0
+seaborn>=0.13.0

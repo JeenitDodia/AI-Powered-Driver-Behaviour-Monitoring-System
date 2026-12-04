@@ -1,0 +1,15 @@
+# Example YOLO dataset configuration for Custom Driver Safety Detection
+# Copy and customize paths after running training/prepare_dataset.py
+
+path: ./processed/custom_safety
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: seatbelt
+  1: no_seatbelt
+  2: cigarette
+  3: cell_phone
+  4: bottle
+  5: cup

@@ -1,0 +1,59 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Runtime Data & User Files
+data/database/*.db
+data/database/*.db-wal
+data/database/*.db-shm
+data/screenshots/*
+!data/screenshots/.gitkeep
+data/driver_photos/*
+!data/driver_photos/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+
+# Datasets & Heavy Weights
+datasets/raw/
+datasets/processed/
+datasets/*/*
+!datasets/README.md
+!datasets/dataset.example.yaml
+models/pretrained/*.pt
+models/pretrained/*.task
+models/pretrained/*.onnx
+models/custom/*.pt
+models/custom/*.onnx
+models/custom/*.pth
+!models/README.md
+runs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

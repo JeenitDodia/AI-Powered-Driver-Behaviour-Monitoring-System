@@ -1,0 +1,111 @@
+{
+  "performance_preset": "balanced",
+  "camera": {
+    "device_index": 0,
+    "frame_width": 640,
+    "frame_height": 480,
+    "target_fps": 20,
+    "yolo_frame_skip": 1,
+    "pose_frame_skip": 1,
+    "driver_roi": {
+      "enabled": true,
+      "x1": 0.08,
+      "y1": 0.04,
+      "x2": 0.92,
+      "y2": 0.98
+    }
+  },
+  "inference": {
+    "device": "auto",
+    "yolo_confidence": 0.25,
+    "yolo_iou": 0.45,
+    "yolo_imgsz": 640,
+    "face_min_detection_confidence": 0.45,
+    "face_min_presence_confidence": 0.45,
+    "face_min_tracking_confidence": 0.45,
+    "use_onnx": false
+  },
+  "thresholds": {
+    "ear_threshold": 0.21,
+    "ear_calibration_ratio": 0.76,
+    "mar_threshold": 0.46,
+    "perclos_warning_threshold": 0.2,
+    "perclos_critical_threshold": 0.35,
+    "perclos_window_seconds": 60.0,
+    "blink_max_duration_seconds": 0.4,
+    "eye_closure_warning_seconds": 1.2,
+    "eye_closure_critical_seconds": 2.5,
+    "sustained_eye_closure_alarm_seconds": 6.0,
+    "yawn_min_duration_seconds": 1.0,
+    "yawn_window_seconds": 300.0,
+    "repeated_yawn_count": 2,
+    "head_yaw_threshold_deg": 24.0,
+    "head_pitch_down_threshold_deg": 18.0,
+    "head_pitch_up_threshold_deg": 20.0,
+    "distraction_duration_seconds": 2.0,
+    "nodding_min_cycles": 2,
+    "phone_confirm_seconds": 0.7,
+    "phone_critical_seconds": 6.0,
+    "phone_proximity_ratio": 0.5,
+    "seatbelt_confirm_seconds": 3.0,
+    "smoking_confirm_seconds": 1.4,
+    "eating_confirm_seconds": 0.8,
+    "min_brightness": 35.0,
+    "max_brightness": 235.0,
+    "frozen_frame_seconds": 3.0
+  },
+  "modules": {
+    "drowsiness": true,
+    "yawning": true,
+    "distraction": true,
+    "phone_usage": true,
+    "seatbelt": true,
+    "smoking": false,
+    "eating_drinking": true,
+    "activity_classifier": false
+  },
+  "alerts": {
+    "audio_enabled": true,
+    "voice_enabled": true,
+    "volume": 0.8,
+    "stationary_mute": false,
+    "cooldown_seconds": 12.0,
+    "enabled_types": {
+      "prolonged_eye_closure": true,
+      "drowsiness_perclos": true,
+      "yawn_detected": true,
+      "repeated_yawning": true,
+      "head_nodding": true,
+      "distraction": true,
+      "phone_usage": true,
+      "seatbelt_absent": true,
+      "smoking": true,
+      "eating_drinking": true,
+      "monitoring_unavailable": true
+    }
+  },
+  "risk_weights": {
+    "drowsiness": 35.0,
+    "yawning": 15.0,
+    "distraction": 25.0,
+    "phone_usage": 25.0,
+    "seatbelt_absent": 15.0,
+    "smoking": 10.0,
+    "eating_drinking": 10.0,
+    "recency_half_life_seconds": 45.0,
+    "concurrent_multiplier": 1.15
+  },
+  "privacy": {
+    "save_event_screenshots": false,
+    "retention_days": 30,
+    "max_upload_size_mb": 500
+  },
+  "ui": {
+    "theme": "dark",
+    "show_landmarks": true,
+    "show_boxes": true,
+    "show_labels": true,
+    "show_confidence": true,
+    "show_driver_roi": true
+  }
+}

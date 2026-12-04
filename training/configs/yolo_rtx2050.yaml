@@ -1,0 +1,24 @@
+# Conservative YOLO11n training profile optimized for NVIDIA RTX 2050 (4 GB VRAM) + 8 GB System RAM
+model: models/pretrained/yolo11n.pt
+data: datasets/dataset.example.yaml
+epochs: 60
+patience: 15
+batch: 4
+imgsz: 416
+workers: 2
+device: auto
+amp: true
+cache: false
+optimizer: auto
+lr0: 0.01
+cos_lr: true
+close_mosaic: 10
+hsv_h: 0.015
+hsv_s: 0.5
+hsv_v: 0.35
+degrees: 8.0
+translate: 0.08
+scale: 0.25
+fliplr: 0.5
+project: runs/yolo
+name: driver_safety_yolo11n

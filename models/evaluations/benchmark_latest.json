@@ -1,0 +1,54 @@
+{
+  "benchmarked_at": "2026-12-04T14:06:25.881575+00:00",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 2050",
+  "cpu_count": 12,
+  "system_ram_gb": 7.73,
+  "presets": [
+    {
+      "preset": "lightweight",
+      "resolution": "480x360",
+      "yolo_imgsz": 320,
+      "yolo_frame_skip": 4,
+      "frames_measured": 30,
+      "avg_fps": 78.42,
+      "min_fps": 7.56,
+      "max_fps": 102.59,
+      "median_latency_ms": 10.64,
+      "p95_latency_ms": 32.8,
+      "avg_cpu_percent": 34.9,
+      "peak_ram_mb": 1354.7,
+      "peak_gpu_vram_mb": 46.71
+    },
+    {
+      "preset": "balanced",
+      "resolution": "640x480",
+      "yolo_imgsz": 416,
+      "yolo_frame_skip": 2,
+      "frames_measured": 30,
+      "avg_fps": 65.88,
+      "min_fps": 31.03,
+      "max_fps": 110.35,
+      "median_latency_ms": 16.97,
+      "p95_latency_ms": 31.48,
+      "avg_cpu_percent": 43.3,
+      "peak_ram_mb": 1360.2,
+      "peak_gpu_vram_mb": 49.65
+    },
+    {
+      "preset": "high_accuracy",
+      "resolution": "960x720",
+      "yolo_imgsz": 640,
+      "yolo_frame_skip": 1,
+      "frames_measured": 30,
+      "avg_fps": 40.93,
+      "min_fps": 27.65,
+      "max_fps": 62.15,
+      "median_latency_ms": 24.23,
+      "p95_latency_ms": 34.66,
+      "avg_cpu_percent": 39.2,
+      "peak_ram_mb": 1384.1,
+      "peak_gpu_vram_mb": 59.77
+    }
+  ]
+}
